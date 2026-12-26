@@ -14,36 +14,6 @@
     "School life"
   ],
   "completed": true,
-  "volume_covers": {
-    "1": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/1cf8f53ee2/01.webp",
-    "2": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/4375548e80/02.webp",
-    "3": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/927e81124d/03.webp",
-    "4": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/42a19e67e7/04.webp",
-    "5": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/3b88133e40/05.webp",
-    "6": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/3faab60aed/06.webp",
-    "7": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/26b7194154/07.webp",
-    "8": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/1e9b8412e6/08.webp",
-    "9": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/6788fd08c4/09.webp",
-    "10": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/0942fe3b29/10.webp",
-    "11": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/dde4967a8e/11.webp",
-    "12": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/3d40261d68/12.webp",
-    "13": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/ac4b819cbd/13.webp",
-    "14": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/736850a430/14.webp",
-    "15": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/6bf22e09a6/15.webp",
-    "16": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/aa7bd10ab1/16.webp",
-    "17": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/aeb78caf18/17.webp",
-    "18": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/f63a2c69ef/18.webp",
-    "19": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/b7b0564ecc/19.webp",
-    "20": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/dd3f16b310/20.webp",
-    "21": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/d7ce143dba/21.webp",
-    "22": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/dc63a25e7f/22.webp",
-    "23": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/e9edbc4c19/23.webp",
-    "24": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/3f23adff09/24.webp",
-    "25": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/f6f9502968/25.webp",
-    "26": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/1b8ae5d72d/26.webp",
-    "27": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/c04228cacc/27.webp",
-    "28": "https://img.teamscanr.fr/covers/kaguya-sama-couleur/tomes/a612a18150/28.webp"
-  },
   "chapters": {
     "78": {
       "title": "Kaguya n'est pas effrayée",
@@ -66,7 +36,7 @@
       "volume": "8",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/80/pages-9932dc3d33.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/80/pages-b4742c902f.json"
       }
     },
     "81": {
@@ -98,7 +68,7 @@
       "volume": "9",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/84/pages-7a208cb9dd.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/84/pages-1ebabd8eb9.json"
       }
     },
     "85": {
@@ -154,7 +124,7 @@
       "volume": "9",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/91/pages-1cd5c50a34.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/91/pages-9662a03837.json"
       }
     },
     "92": {
@@ -194,7 +164,7 @@
       "volume": "10",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/96/pages-0119f8c8bb.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/96/pages-81eb557d6b.json"
       }
     },
     "97": {
@@ -202,7 +172,7 @@
       "volume": "10",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/97/pages-6341a9a7d9.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/97/pages-9089cfb222.json"
       }
     },
     "98": {
@@ -242,7 +212,7 @@
       "volume": "11",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/102/pages-1d0ce8566f.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/102/pages-89889dacd3.json"
       }
     },
     "103": {
@@ -250,7 +220,7 @@
       "volume": "11",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/103/pages-16d4c207ab.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/103/pages-d1b0f23791.json"
       }
     },
     "104": {
@@ -258,7 +228,7 @@
       "volume": "11",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/104/pages-1d1afa1a31.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/104/pages-888a25e8cd.json"
       }
     },
     "105": {
@@ -266,7 +236,7 @@
       "volume": "11",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/105/pages-e0dd2cff4f.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/105/pages-687d7ea00b.json"
       }
     },
     "106": {
@@ -282,7 +252,7 @@
       "volume": "11",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/107/pages-bbd246963d.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/107/pages-417d32049b.json"
       }
     },
     "108": {
@@ -338,7 +308,7 @@
       "volume": "12",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/114/pages-81bef66f48.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/114/pages-5e6801b1fb.json"
       }
     },
     "115": {
@@ -410,7 +380,7 @@
       "volume": "13",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/123/pages-320693a4df.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/123/pages-3ba8d86796.json"
       }
     },
     "124": {
@@ -578,7 +548,7 @@
       "volume": "15",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/144/pages-e3f3058f05.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/144/pages-7fc490f9cd.json"
       }
     },
     "145": {
@@ -586,7 +556,7 @@
       "volume": "15",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/145/pages-c12fa54f81.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/145/pages-d1ed246412.json"
       }
     },
     "146": {
@@ -698,7 +668,7 @@
       "volume": "16",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/159/pages-c556176686.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/159/pages-8ac5ad5827.json"
       }
     },
     "160": {
@@ -770,7 +740,7 @@
       "volume": "17",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/168/pages-b8cbf01086.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/168/pages-fb1cb06917.json"
       }
     },
     "169": {
@@ -786,7 +756,7 @@
       "volume": "17",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/170/pages-3f30ac1664.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/170/pages-589e7355da.json"
       }
     },
     "171": {
@@ -906,7 +876,7 @@
       "volume": "19",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/184/pages-c97ceafb20.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/184/pages-c59af761bc.json"
       }
     },
     "185": {
@@ -914,7 +884,7 @@
       "volume": "19",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/185/pages-bed6a52056.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/185/pages-abac4bc292.json"
       }
     },
     "186": {
@@ -922,7 +892,7 @@
       "volume": "19",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/186/pages-237468fc7e.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/186/pages-b660052492.json"
       }
     },
     "187": {
@@ -938,7 +908,7 @@
       "volume": "19",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/188/pages-4c628767ce.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/188/pages-c03d40eb93.json"
       }
     },
     "189": {
@@ -970,7 +940,7 @@
       "volume": "20",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/192/pages-41acbeea58.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/192/pages-1052a81af0.json"
       }
     },
     "193": {
@@ -978,7 +948,7 @@
       "volume": "20",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/193/pages-66aad46b8f.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/193/pages-8c998f1e4c.json"
       }
     },
     "194": {
@@ -986,7 +956,7 @@
       "volume": "20",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/194/pages-8ee8c9f84a.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/194/pages-c2f499f629.json"
       }
     },
     "195": {
@@ -1002,7 +972,7 @@
       "volume": "20",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/196/pages-eacbb01120.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/196/pages-1e2b0f72e5.json"
       }
     },
     "197": {
@@ -1026,7 +996,7 @@
       "volume": "20",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/199/pages-258895a878.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/199/pages-42812b68cf.json"
       }
     },
     "200": {
@@ -1146,7 +1116,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/213/pages-5c9089cb58.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/213/pages-681736a22e.json"
       }
     },
     "214": {
@@ -1170,7 +1140,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/216/pages-ef875604d8.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/216/pages-8367d91e0c.json"
       }
     },
     "217": {
@@ -1178,7 +1148,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/217/pages-57e74aae8e.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/217/pages-fb4714c15f.json"
       }
     },
     "218": {
@@ -1186,7 +1156,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/218/pages-46f33a2801.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/218/pages-9afadbedf6.json"
       }
     },
     "219": {
@@ -1194,7 +1164,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/219/pages-753459ee4b.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/219/pages-3751593c3f.json"
       }
     },
     "220": {
@@ -1210,7 +1180,7 @@
       "volume": "22",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/221/pages-b3227cd023.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/221/pages-ab1479b1fb.json"
       }
     },
     "222": {
@@ -1242,7 +1212,7 @@
       "volume": "23",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/225/pages-44f898b106.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/225/pages-f1b6343f1c.json"
       }
     },
     "226": {
@@ -1338,7 +1308,7 @@
       "volume": "24",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/237/pages-1955b036f8.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/237/pages-833816543b.json"
       }
     },
     "238": {
@@ -1386,7 +1356,7 @@
       "volume": "25",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/243/pages-a6e1827f06.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/243/pages-50992c1ffc.json"
       }
     },
     "244": {
@@ -1562,7 +1532,7 @@
       "volume": "27",
       "last_updated": "1798226989",
       "groups": {
-        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/265/pages-aa096c95a5.json"
+        "ScanR": "https://img.teamscanr.fr/prive/ae7fbf52ec397d40570b/265/pages-5c7695d626.json"
       }
     },
     "266": {
