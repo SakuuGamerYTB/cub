@@ -11,6 +11,32 @@
     "Drame",
     "Slice of Life"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/7645f13aab/01.webp",
+    "2": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/c37505236c/02.webp",
+    "3": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/985aeaa46e/03.webp",
+    "4": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/31c3d14089/04.webp",
+    "5": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/6be23b4d9b/05.webp",
+    "6": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/c70a9e3e51/06.webp",
+    "7": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/5ca74a8507/07.webp",
+    "8": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/e311b63c08/08.webp",
+    "9": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/f23cee5a7d/09.webp",
+    "10": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/6f50fd85de/10.webp",
+    "11": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/a6f557a86e/11.webp",
+    "12": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/e94905e0ca/12.webp",
+    "13": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/09f67ee8e3/13.webp",
+    "14": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/4b91e8ffe3/14.webp",
+    "15": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/bf9d20ed3c/15.webp",
+    "16": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/35105dedc3/16.webp",
+    "17": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/7835ce1cc3/17.webp",
+    "18": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/507d8ea0fa/18.webp",
+    "19": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/607a9d6cb8/19.webp",
+    "20": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/3b3adcf752/20.webp",
+    "21": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/e93bdbbc03/21.webp",
+    "22": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/7e9b39bd58/22.webp",
+    "23": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/cfdacf909c/23.webp",
+    "24": "https://img.teamscanr.fr/covers/cinderella-gray/tomes/4954e34b23/24.webp"
+  },
   "chapters": {
     "1": {
       "title": "Juste ici",

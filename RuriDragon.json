@@ -12,6 +12,14 @@
     "Surnaturel"
   ],
   "completed": true,
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/74a9e12bb4/01.webp",
+    "2": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/62da96da1d/02.webp",
+    "3": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/07cab040a4/03.webp",
+    "4": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/f28edb89b1/04.webp",
+    "5": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/92d14c119a/05.webp",
+    "6": "https://img.teamscanr.fr/covers/ruri-dragon/tomes/f85ee23489/06.webp"
+  },
   "chapters": {
     "1": {
       "title": "Ça n'a rien à voir avec les cornes",

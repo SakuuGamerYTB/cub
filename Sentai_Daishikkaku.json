@@ -14,6 +14,31 @@
     "Super-héros",
     "Aventure"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/26df158aa6/01.webp",
+    "2": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/14c1046d67/02.webp",
+    "3": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/28fe8477bf/03.webp",
+    "4": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/f4f3990af6/04.webp",
+    "5": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/79f64c9c2c/05.webp",
+    "6": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/76ad74b345/06.webp",
+    "7": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/73ef6142b1/07.webp",
+    "8": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/fbe7ea1446/08.webp",
+    "9": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/8f3dbd3dae/09.webp",
+    "10": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/69af766933/10.webp",
+    "11": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/5522f2a55a/11.webp",
+    "12": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/d84dd8545d/12.webp",
+    "13": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/ae9caab26d/13.webp",
+    "14": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/58c65213a1/14.webp",
+    "15": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/ac38928f04/15.webp",
+    "16": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/010f6b7c70/16.webp",
+    "17": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/89c3f343c1/17.webp",
+    "18": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/42c01ea0af/18.webp",
+    "19": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/59379ae6e3/19.webp",
+    "20": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/6d0072f509/20.webp",
+    "21": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/f93b1a449f/21.webp",
+    "22": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/f65fa839dc/22.webp",
+    "23": "https://img.teamscanr.fr/covers/sentai-daishikkaku/tomes/ba1e697fcd/23.webp"
+  },
   "chapters": {
     "1": {
       "title": "R1000",

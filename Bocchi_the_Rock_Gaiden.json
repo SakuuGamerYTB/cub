@@ -11,6 +11,16 @@
     "Slice of Life",
     "Musique"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/eb23c5954d/01.webp",
+    "2": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/8d68fa01ed/02.webp",
+    "3": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/bf424a4a03/03.webp",
+    "4": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/e1d911e433/04.webp",
+    "5": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/8243a2de9f/05.webp",
+    "6": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/eeda560bb9/06.webp",
+    "7": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/8c270d4ac4/07.webp",
+    "8": "https://img.teamscanr.fr/covers/kikuri-the-rock/tomes/a822adbc19/08.webp"
+  },
   "chapters": {
     "1": {
       "title": "",

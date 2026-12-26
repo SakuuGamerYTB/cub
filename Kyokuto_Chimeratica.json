@@ -14,6 +14,12 @@
     "Arts martiaux",
     "Post-apocalyptique"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/kyokuto-chimeratica/tomes/7a58d9fa50/01.webp",
+    "2": "https://img.teamscanr.fr/covers/kyokuto-chimeratica/tomes/9756ae3a2f/02.webp",
+    "3": "https://img.teamscanr.fr/covers/kyokuto-chimeratica/tomes/d7bb5a8ffb/03.webp",
+    "4": "https://img.teamscanr.fr/covers/kyokuto-chimeratica/tomes/5f4a03e4b4/04.webp"
+  },
   "chapters": {
     "1": {
       "title": "Chimère du Far East",

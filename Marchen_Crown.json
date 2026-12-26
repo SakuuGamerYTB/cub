@@ -12,6 +12,13 @@
     "Fantasy",
     "Tragédie"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/marchen-crown/tomes/6846768b47/01.webp",
+    "2": "https://img.teamscanr.fr/covers/marchen-crown/tomes/3c6887a7fd/02.webp",
+    "3": "https://img.teamscanr.fr/covers/marchen-crown/tomes/17bde5d0ad/03.webp",
+    "4": "https://img.teamscanr.fr/covers/marchen-crown/tomes/e2296d05f4/04.webp",
+    "5": "https://img.teamscanr.fr/covers/marchen-crown/tomes/5745dd650d/05.webp"
+  },
   "chapters": {
     "0": {
       "title": "Bonheur éternel",

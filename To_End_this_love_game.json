@@ -12,6 +12,17 @@
     "School life"
   ],
   "completed": true,
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/34e107c04a/01.webp",
+    "2": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/bd80dcfdf7/02.webp",
+    "3": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/36ed4130e6/03.webp",
+    "4": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/61dfa39536/04.webp",
+    "5": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/d4e98236e0/05.webp",
+    "6": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/98fba02b45/06.webp",
+    "7": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/57845d4c97/07.webp",
+    "8": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/3864eef92b/08.webp",
+    "9": "https://img.teamscanr.fr/covers/aishiteru-game/tomes/4e08e0014f/09.webp"
+  },
   "chapters": {
     "1": {
       "title": "Des amis d'enfance qui ne veulent pas perdre",

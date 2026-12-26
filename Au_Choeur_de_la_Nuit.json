@@ -14,6 +14,23 @@
     "School life"
   ],
   "completed": true,
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/3ab2b2309a/01.webp",
+    "2": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/1922261813/02.webp",
+    "3": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/3851dab9e8/03.webp",
+    "4": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/f6f8eb09e6/04.webp",
+    "5": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/61912b5013/05.webp",
+    "6": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/b58a327b22/06.webp",
+    "7": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/7e73177a3d/07.webp",
+    "8": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/fcab934247/08.webp",
+    "9": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/14b997945e/09.webp",
+    "10": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/203f00c68c/10.webp",
+    "11": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/f3231b7ee6/11.webp",
+    "12": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/650a8f6d95/12.webp",
+    "13": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/476dfb1722/13.webp",
+    "14": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/bb930019a5/14.webp",
+    "15": "https://img.teamscanr.fr/covers/au-choeur-de-la-nuit/tomes/4da77d2111/15.webp"
+  },
   "chapters": {
     "1": {
       "title": "RE:START",

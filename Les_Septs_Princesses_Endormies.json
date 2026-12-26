@@ -12,6 +12,21 @@
     "Fantasy",
     "Magie"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/7-princesses/tomes/871eb5f12d/01.webp",
+    "2": "https://img.teamscanr.fr/covers/7-princesses/tomes/83ae588cf5/02.webp",
+    "3": "https://img.teamscanr.fr/covers/7-princesses/tomes/07d5a2345f/03.webp",
+    "4": "https://img.teamscanr.fr/covers/7-princesses/tomes/c22c89cc67/04.webp",
+    "5": "https://img.teamscanr.fr/covers/7-princesses/tomes/dcd5384600/05.webp",
+    "6": "https://img.teamscanr.fr/covers/7-princesses/tomes/92e0488290/06.webp",
+    "7": "https://img.teamscanr.fr/covers/7-princesses/tomes/215a0bc094/07.webp",
+    "8": "https://img.teamscanr.fr/covers/7-princesses/tomes/f7463f9c8f/08.webp",
+    "9": "https://img.teamscanr.fr/covers/7-princesses/tomes/54056b7c48/09.webp",
+    "10": "https://img.teamscanr.fr/covers/7-princesses/tomes/da3caa17f1/10.webp",
+    "11": "https://img.teamscanr.fr/covers/7-princesses/tomes/b42e84cbff/11.webp",
+    "12": "https://img.teamscanr.fr/covers/7-princesses/tomes/4647e99152/12.webp",
+    "13": "https://img.teamscanr.fr/covers/7-princesses/tomes/09509b1db3/13.webp"
+  },
   "chapters": {
     "1": {
       "title": "Les baisers interdits",

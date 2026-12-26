@@ -13,6 +13,15 @@
     "Slice of Life",
     "School life"
   ],
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/star-blossom/tomes/39231800bd/01.webp",
+    "2": "https://img.teamscanr.fr/covers/star-blossom/tomes/331d5fd79e/02.webp",
+    "3": "https://img.teamscanr.fr/covers/star-blossom/tomes/53b7e86e37/03.webp",
+    "4": "https://img.teamscanr.fr/covers/star-blossom/tomes/608247dec7/04.webp",
+    "5": "https://img.teamscanr.fr/covers/star-blossom/tomes/629e0c35c1/05.webp",
+    "6": "https://img.teamscanr.fr/covers/star-blossom/tomes/8e3f0d7fae/06.webp",
+    "7": "https://img.teamscanr.fr/covers/star-blossom/tomes/93d0d5d9b9/07.webp"
+  },
   "chapters": {
     "1": {
       "title": "Il y a un rêve que je veux atteindre avec toi",

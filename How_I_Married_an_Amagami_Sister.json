@@ -15,6 +15,30 @@
     "Surnaturel"
   ],
   "completed": true,
+  "volume_covers": {
+    "1": "https://img.teamscanr.fr/covers/amagami-sister/tomes/8792db5d78/01.webp",
+    "2": "https://img.teamscanr.fr/covers/amagami-sister/tomes/99753396ba/02.webp",
+    "3": "https://img.teamscanr.fr/covers/amagami-sister/tomes/b1a8665ace/03.webp",
+    "4": "https://img.teamscanr.fr/covers/amagami-sister/tomes/177e0bf46f/04.webp",
+    "5": "https://img.teamscanr.fr/covers/amagami-sister/tomes/fc9f46b279/05.webp",
+    "6": "https://img.teamscanr.fr/covers/amagami-sister/tomes/e7d0713177/06.webp",
+    "7": "https://img.teamscanr.fr/covers/amagami-sister/tomes/c10f7b4926/07.webp",
+    "8": "https://img.teamscanr.fr/covers/amagami-sister/tomes/f85710fe16/08.webp",
+    "9": "https://img.teamscanr.fr/covers/amagami-sister/tomes/3966a7bad0/09.webp",
+    "10": "https://img.teamscanr.fr/covers/amagami-sister/tomes/ab1547a13d/10.webp",
+    "11": "https://img.teamscanr.fr/covers/amagami-sister/tomes/0d58ac4b87/11.webp",
+    "12": "https://img.teamscanr.fr/covers/amagami-sister/tomes/2a5a272e86/12.webp",
+    "13": "https://img.teamscanr.fr/covers/amagami-sister/tomes/288ed5900e/13.webp",
+    "14": "https://img.teamscanr.fr/covers/amagami-sister/tomes/71ff58c240/14.webp",
+    "15": "https://img.teamscanr.fr/covers/amagami-sister/tomes/273be835bb/15.webp",
+    "16": "https://img.teamscanr.fr/covers/amagami-sister/tomes/37afc836c8/16.webp",
+    "17": "https://img.teamscanr.fr/covers/amagami-sister/tomes/b02997ae41/17.webp",
+    "18": "https://img.teamscanr.fr/covers/amagami-sister/tomes/17ee2af15c/18.webp",
+    "19": "https://img.teamscanr.fr/covers/amagami-sister/tomes/4dd99f4843/19.webp",
+    "20": "https://img.teamscanr.fr/covers/amagami-sister/tomes/851277d6b0/20.webp",
+    "21": "https://img.teamscanr.fr/covers/amagami-sister/tomes/7fb3756cd4/21.webp",
+    "22": "https://img.teamscanr.fr/covers/amagami-sister/tomes/a196d3881d/22.webp"
+  },
   "chapters": {
     "1": {
       "title": "Un miracle apparaît",
