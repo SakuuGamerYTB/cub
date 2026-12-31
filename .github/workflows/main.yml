@@ -3,7 +3,7 @@ name: Synchroniser les fichiers JSON avec Cloudflare R2
 
 # Déclencheurs du workflow
 on:
-  # 1. Se déclenche à chaque push sur la branche "main"
+  # 1. Se déclenche sur les modifications des données de main et develop
   push:
     branches: [ "main", "develop" ]
     paths:
@@ -12,6 +12,11 @@ on:
 
   # 2. Permet de lancer manuellement le workflow depuis l'onglet "Actions"
   workflow_dispatch:
+
+# Un seul envoi à la fois par environnement. Laisser finir les écritures R2 en cours.
+concurrency:
+  group: sync-r2-${{ github.ref_name }}
+  cancel-in-progress: false
 
 # Les tâches à exécuter
 jobs:
@@ -26,10 +31,13 @@ jobs:
 
     # Les étapes de la tâche
     steps:
-      # Étape 1 : Récupérer le code de ton dépôt
+      # L'ordre de démarrage peut différer de l'ordre des push. Après l'attente,
+      # lire la branche à jour, même si le déclencheur est un ancien commit.
       - name: Récupération du code
         uses: actions/checkout@v4
-        
+        with:
+          ref: ${{ github.ref }}
+
       # Étape 2 : Créer un fichier d'index avec la liste des fichiers JSON
       - name: Création de l'index des fichiers JSON
         id: create_index
